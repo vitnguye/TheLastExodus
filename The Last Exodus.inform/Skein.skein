@@ -1,0 +1,1010 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Skein rootNode="node-1">
+  <generator>Windows Inform 10.1.2</generator>
+  <item nodeId="node-1">
+    <command xml:space="preserve">The Last Exodus</command>
+    <result xml:space="preserve">Please press SPACE to continue.</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-2"/>
+    </children>
+  </item>
+  <item nodeId="node-2">
+    <command xml:space="preserve"> </command>
+    <result xml:space="preserve">Stasis Chamber&#x000A;You're on a colony ship on a voyage to colonize a new planet. You wake up from deep sleep inside a stasis pod. You expected to be on the planet, but instead you're assaulted by alarms, screams, and explosions. A little girl begs for help to anyone willing to listen.&#x000A;&#x000A;You can see pack (closed), a body (in which is a spacesuit) and a little girl here.&#x000A;&#x000A;The Last Exodus&#x000A;Escape from the Colony Ship by Victor Nguyen&#x000A;Release 1 / Serial number 240611 / Inform 7 v10.1.2 / D&#x000A;&#x000A;&#x000A;&#x000A;Stasis Chamber&#x000A;You're on a colony ship on a voyage to colonize a new planet. You wake up from deep sleep inside a stasis pod. You expected to be on the planet, but instead you're assaulted by alarms, screams, and explosions. A little girl begs for help to anyone willing to listen.&#x000A;&#x000A;You can see pack (closed), a body (in which is a spacesuit) and a little girl here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-33"/>
+      <child nodeId="node-3"/>
+    </children>
+  </item>
+  <item nodeId="node-33">
+    <command xml:space="preserve">get pack</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-34"/>
+      <child nodeId="node-57"/>
+    </children>
+  </item>
+  <item nodeId="node-34">
+    <command xml:space="preserve">open pack</command>
+    <result xml:space="preserve">You open pack, revealing a laser pistol.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-35"/>
+    </children>
+  </item>
+  <item nodeId="node-35">
+    <command xml:space="preserve">get pistol</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-36"/>
+    </children>
+  </item>
+  <item nodeId="node-36">
+    <command xml:space="preserve">close pack</command>
+    <result xml:space="preserve">You close pack.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-37"/>
+    </children>
+  </item>
+  <item nodeId="node-37">
+    <command xml:space="preserve">wear spacesuit</command>
+    <result xml:space="preserve">(first taking the spacesuit)&#x000A;You put on the spacesuit.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-38"/>
+    </children>
+  </item>
+  <item nodeId="node-38">
+    <command xml:space="preserve">look girl</command>
+    <result xml:space="preserve">She looks scared and lost, desperately needing your help.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-39"/>
+    </children>
+  </item>
+  <item nodeId="node-39">
+    <command xml:space="preserve">talk girl</command>
+    <result xml:space="preserve">"The ship's been hit by a metoerite and everyone is getting evacuated, but the escape pod I'm assigned to got destroyed in that section. Half the escape pods are gone and all the adults are going crazy fighting for the remaining pods! Please help me reach an escape pod!" the little girl begs."&#x000A;&#x000A;If you want to help her, take her hand.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-40"/>
+    </children>
+  </item>
+  <item nodeId="node-40">
+    <command xml:space="preserve">take hand</command>
+    <result xml:space="preserve">You take the little girl's hand, and she looks at you with a mixture of fear and hope.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-41"/>
+    </children>
+  </item>
+  <item nodeId="node-41">
+    <command xml:space="preserve">look girl</command>
+    <result xml:space="preserve">She looks like she's on edge, but determined to survive.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-42"/>
+    </children>
+  </item>
+  <item nodeId="node-42">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Heavily Damaged Corridor&#x000A;The corridor is heavily damaged, with flickering lights and debris scattered everywhere. Frantic passengers are fighting each other, trying to get to the escape pods. At the end of the corridor are the lauch bays for the escape pods.&#x000A;&#x000A;You can see a little girl and a Hostile Passenger here.&#x000A;&#x000A;They attack you, dealing 3 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-43"/>
+    </children>
+  </item>
+  <item nodeId="node-43">
+    <command xml:space="preserve">look passenger</command>
+    <result xml:space="preserve">There's blood all over her face and clothes. She's lost it.&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-44"/>
+    </children>
+  </item>
+  <item nodeId="node-44">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 0 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-45"/>
+    </children>
+  </item>
+  <item nodeId="node-45">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 8 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-46"/>
+    </children>
+  </item>
+  <item nodeId="node-46">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 5 damage!&#x000A;The Hostile Passenger is dead.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-47"/>
+    </children>
+  </item>
+  <item nodeId="node-47">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Pod Bay 22&#x000A;In this escape pod room, the atmosphere is tense. Everyone is desperate to escape. You can see there's still an open escape pod. Enter the Escape pod while you still have a chance.&#x000A;&#x000A;You can see a little girl, an escape pod door, a protective man and a wounded woman here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-48"/>
+    </children>
+  </item>
+  <item nodeId="node-48">
+    <command xml:space="preserve">look man</command>
+    <result xml:space="preserve">He looks desperate to get out with his wife and is ready to fight you to keep this pod&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-49"/>
+    </children>
+  </item>
+  <item nodeId="node-49">
+    <command xml:space="preserve">look woman</command>
+    <result xml:space="preserve">The wounded woman has a big bloody gash on her shoulder. Likely stab wound. She look terrified as she makes her way into the pod. She just wants to leave as soon as possible&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-50"/>
+    </children>
+  </item>
+  <item nodeId="node-50">
+    <command xml:space="preserve">talk man</command>
+    <result xml:space="preserve">The points a pistol at you. "We found this pod first. I'll kill you to save my wife if I have to."&#x000A;&#x000A;You mention that you have a little girl you're trying to save.&#x000A;&#x000A;"Little girl? Are you blind that's a droid! Unless she's an albino, humans don't have red eyes."&#x000A;&#x000A;It's been dark this whole time, but now that you look at the girl in a more lit room, you see that she has red eyes.&#x000A;&#x000A;"I'm a librarian droid. I contain all of humanity's literature. I can't leave without a human escort. It's why I chose you. My mission to preserve knowledge is too important. Please, I can't just all these books die with me!&#x000A;&#x000A;"Like hell I'll give up this escape pod to a damn bot!"&#x000A;&#x000A;He raises his gun and shoots at you.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-51"/>
+    </children>
+  </item>
+  <item nodeId="node-51">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 5 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-52"/>
+    </children>
+  </item>
+  <item nodeId="node-52">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 8 damage!&#x000A;The protective man is dead.&#x000A;the woman screams. "NOOOOOOOO!"&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-53"/>
+    </children>
+  </item>
+  <item nodeId="node-53">
+    <command xml:space="preserve">enter pod</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Escape Pod&#x000A;The Escape Pod itself is a 2 seater.  It's calm here as if the chaos outside of it doesn't exist.&#x000A;&#x000A;You can see a little girl, an escape pod door and a lever here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-54"/>
+    </children>
+  </item>
+  <item nodeId="node-54">
+    <command xml:space="preserve">close door</command>
+    <result xml:space="preserve">You close the escape pod door.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-55"/>
+    </children>
+  </item>
+  <item nodeId="node-55">
+    <command xml:space="preserve">lock door</command>
+    <result xml:space="preserve">You lock the escape pod door securely.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-56"/>
+    </children>
+  </item>
+  <item nodeId="node-56">
+    <command xml:space="preserve">pull lever</command>
+    <result xml:space="preserve">You pull the lever and feel the pod shake as it prepares to launch. Some people pound at the glass as the pod blasts off. The little girl watches simply watches in horror. Their faces of desperation etched into both you and the girl's mind. You bury it away as your pod gets more distance. Eventually the Colony ship explodes. You look through the window. Other pods have managed to survive the disaster.&#x000A;&#x000A;&#x000A;&#x000A;    *** You feel your pod shudder again. You look out the window as best you can and see a planet down below. As the pod makes its descent, you close your eyes, hoping you this was all a nightmare and that you'll wake up in your stasis pod. You were all suppose to be the best hope of humanity. With all the carnage that happen, can you even call yourself that? What about the other survivors? Were those who made it really worth saving?&#x000A;&#x000A; You hear a quiet whisper from the girl. "....thank you." ***&#x000A;&#x000A;&#x000A;&#x000A;&#x000A;Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-57">
+    <command xml:space="preserve">wear pack</command>
+    <result xml:space="preserve">You put on pack.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-58"/>
+    </children>
+  </item>
+  <item nodeId="node-58">
+    <command xml:space="preserve">open pack</command>
+    <result xml:space="preserve">You open pack, revealing a laser pistol.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-59"/>
+    </children>
+  </item>
+  <item nodeId="node-59">
+    <command xml:space="preserve">get pistol</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-60"/>
+    </children>
+  </item>
+  <item nodeId="node-60">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Stasis Chamber&#x000A;You're on a colony ship on a voyage to colonize a new planet. You wake up from deep sleep inside a stasis pod. You expected to be on the planet, but instead you're assaulted by alarms, screams, and explosions. A little girl begs for help to anyone willing to listen.&#x000A;&#x000A;You can see a body (in which is a spacesuit) and a little girl here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-61"/>
+    </children>
+  </item>
+  <item nodeId="node-61">
+    <command xml:space="preserve">look girl</command>
+    <result xml:space="preserve">She looks scared and lost, desperately needing your help.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-62"/>
+    </children>
+  </item>
+  <item nodeId="node-62">
+    <command xml:space="preserve">talk girl</command>
+    <result xml:space="preserve">"The ship's been hit by a metoerite and everyone is getting evacuated, but the escape pod I'm assigned to got destroyed. Half the escape pods are gone and all the adults are going crazy fighting for the remaining pods! Please help me reach an escape pod!" the little girl begs."&#x000A;&#x000A;If you want to help her, take her hand.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-63"/>
+    </children>
+  </item>
+  <item nodeId="node-63">
+    <command xml:space="preserve">take hand</command>
+    <result xml:space="preserve">You take the little girl's hand, and she looks at you with a mixture of fear and hope.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-64"/>
+    </children>
+  </item>
+  <item nodeId="node-64">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Stasis Chamber&#x000A;You're on a colony ship on a voyage to colonize a new planet. You wake up from deep sleep inside a stasis pod. You expected to be on the planet, but instead you're assaulted by alarms, screams, and explosions. A little girl begs for help to anyone willing to listen.&#x000A;&#x000A;You can see a body (in which is a spacesuit) and a little girl here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-65"/>
+    </children>
+  </item>
+  <item nodeId="node-65">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Heavily Damaged Corridor&#x000A;The corridor is heavily damaged, with flickering lights and debris scattered everywhere. Frantic passengers are fighting each other, trying to get to the escape pods. At the end of the corridor are the lauch bays for the escape pods.&#x000A;&#x000A;You can see a little girl and a Hostile Passenger here.&#x000A;&#x000A;They attack you, dealing 2 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-66"/>
+    </children>
+  </item>
+  <item nodeId="node-66">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger but miss.&#x000A;&#x000A;They attack you, dealing 2 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-67"/>
+    </children>
+  </item>
+  <item nodeId="node-67">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger but miss.&#x000A;&#x000A;They attack you, dealing 3 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-68"/>
+    </children>
+  </item>
+  <item nodeId="node-68">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 3 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-69"/>
+    </children>
+  </item>
+  <item nodeId="node-69">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger but miss.&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-70"/>
+    </children>
+  </item>
+  <item nodeId="node-70">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 0 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-71"/>
+    </children>
+  </item>
+  <item nodeId="node-71">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 0 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-72"/>
+    </children>
+  </item>
+  <item nodeId="node-72">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 6 damage!&#x000A;&#x000A;They attack you, dealing 3 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-73"/>
+    </children>
+  </item>
+  <item nodeId="node-73">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger but miss.&#x000A;&#x000A;They attack you, dealing 3 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-74"/>
+    </children>
+  </item>
+  <item nodeId="node-74">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 9 damage!&#x000A;The Hostile Passenger is dead.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-75"/>
+    </children>
+  </item>
+  <item nodeId="node-75">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Heavily Damaged Corridor&#x000A;The corridor is heavily damaged, with flickering lights and debris scattered everywhere. Frantic passengers are fighting each other, trying to get to the escape pods. At the end of the corridor are the lauch bays for the escape pods.&#x000A;&#x000A;You can see a little girl here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-76"/>
+    </children>
+  </item>
+  <item nodeId="node-76">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Pod Bay 22&#x000A;Here you can see there's still an open escape pod. Enter the Escape pod while you still have a chance.&#x000A;&#x000A;You can see a little girl, an escape pod door, a protective man and a wounded woman here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-77"/>
+    </children>
+  </item>
+  <item nodeId="node-77">
+    <command xml:space="preserve">look man</command>
+    <result xml:space="preserve">He looks desperate to get out with his wife and is ready to fight you to keep this pod&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-78"/>
+    </children>
+  </item>
+  <item nodeId="node-78">
+    <command xml:space="preserve">look woman</command>
+    <result xml:space="preserve">The wounded woman has a big bloody cut on her shoulder. She look terrified as she makes her way into the pod. She just wants to leave as soon as possible&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-79"/>
+    </children>
+  </item>
+  <item nodeId="node-79">
+    <command xml:space="preserve">talk man</command>
+    <result xml:space="preserve">The man points a pistol at you. "We found this pod first. I'll kill you to save my wife if I have to."&#x000A;&#x000A;You mention that you have a little girl you're trying to save.&#x000A;&#x000A;"Little girl? Are you blind that's a droid! Humans don't have red eyes."&#x000A;&#x000A;It's been dark this whole time, but now that you look at the girl in a better lit room, you see that she has red eyes.&#x000A;&#x000A;"I'm a librarian droid. I contain all of humanity's literature and I can't leave without a human escort. It's why I chose you. Please, I can't just let all these books die with me!&#x000A;&#x000A;"Like hell I'll give up this escape pod to a damn bot!"&#x000A;&#x000A;He raises his gun and shoots at you.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-80"/>
+    </children>
+  </item>
+  <item nodeId="node-80">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man but miss.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-81"/>
+    </children>
+  </item>
+  <item nodeId="node-81">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 5 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-82"/>
+    </children>
+  </item>
+  <item nodeId="node-82">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man but miss.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-83"/>
+    </children>
+  </item>
+  <item nodeId="node-83">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 7 damage!&#x000A;The protective man is dead.&#x000A;the woman screams. "NOOOOOOOO!"&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-84"/>
+    </children>
+  </item>
+  <item nodeId="node-84">
+    <command xml:space="preserve">enter pod</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Escape Pod&#x000A;The Escape Pod itself is a 2 seater.  It's calm here.&#x000A;&#x000A;You can see a little girl, an escape pod door and a lever here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-85"/>
+    </children>
+  </item>
+  <item nodeId="node-85">
+    <command xml:space="preserve">close door</command>
+    <result xml:space="preserve">You close the escape pod door.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-86"/>
+    </children>
+  </item>
+  <item nodeId="node-86">
+    <command xml:space="preserve">lock door </command>
+    <result xml:space="preserve">You lock the escape pod door securely.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-87"/>
+    </children>
+  </item>
+  <item nodeId="node-87">
+    <command xml:space="preserve">lock door</command>
+    <result xml:space="preserve">You lock the escape pod door securely.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-88"/>
+    </children>
+  </item>
+  <item nodeId="node-88">
+    <command xml:space="preserve">pull lever</command>
+    <result xml:space="preserve">You pull the lever and feel the pod shake as it prepares to launch. The little girl watches in horror as people pound at the window as the pod blasts off.&#x000A;Their faces of desperation etched into both you and the girl's mind. Eventually the Colony ship explodes in the distance. Through the window you see other pods that managed to survive the disaster.&#x000A;&#x000A;&#x000A;&#x000A;    *** You feel your pod shudder again. It's your pod drifting to the planet down below. As the pod makes its descent, you close your eyes. Maybe this was all a nightmare and that you'll wake up in your stasis pod. You were all suppose to be the best of humanity. With all the carnage that happened, can you really say that? What kind of civilization can be made with survivors like these? Were those who made it really worth saving?&#x000A;&#x000A; You hear a quiet whisper from the girl. "....thank you." ***&#x000A;&#x000A;&#x000A;&#x000A;&#x000A;Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-3">
+    <command xml:space="preserve">wear pack</command>
+    <result xml:space="preserve">(first taking pack)&#x000A;You put on pack.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-4"/>
+    </children>
+  </item>
+  <item nodeId="node-4">
+    <command xml:space="preserve">open pack</command>
+    <result xml:space="preserve">You open pack, revealing a laser pistol.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-5"/>
+    </children>
+  </item>
+  <item nodeId="node-5">
+    <command xml:space="preserve">get pistol</command>
+    <result xml:space="preserve">Taken.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-6"/>
+      <child nodeId="node-89"/>
+    </children>
+  </item>
+  <item nodeId="node-6">
+    <command xml:space="preserve">look body</command>
+    <result xml:space="preserve">A Security guard. Clearly dead. He must have been here to help with the evacuation only to be trampled to death when everyone panicked.&#x000A;&#x000A;In the body is a spacesuit.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-7"/>
+      <child nodeId="node-32"/>
+    </children>
+  </item>
+  <item nodeId="node-7">
+    <command xml:space="preserve">wear spacesuit</command>
+    <result xml:space="preserve">(first taking the spacesuit)&#x000A;You put on the spacesuit.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-8"/>
+    </children>
+  </item>
+  <item nodeId="node-8">
+    <command xml:space="preserve">look girl</command>
+    <result xml:space="preserve">She looks scared and lost, desperately needing your help.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-9"/>
+    </children>
+  </item>
+  <item nodeId="node-9">
+    <command xml:space="preserve">talk girl</command>
+    <result xml:space="preserve">"The ship's been hit by a metoerite and everyone is getting evacuated, but the escape pod I'm assigned to got destroyed in that section. Half the escape pods are gone and all the adults are going crazy fighting for the remaining pods! Please help me reach an escape pod!" the little girl begs."&#x000A;&#x000A;If you want to help her, take her hand.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-10"/>
+    </children>
+  </item>
+  <item nodeId="node-10">
+    <command xml:space="preserve">take hand</command>
+    <result xml:space="preserve">You take the little girl's hand, and she looks at you with a mixture of fear and hope.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-11"/>
+    </children>
+  </item>
+  <item nodeId="node-11">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Stasis Chamber&#x000A;You're on a colony ship on a voyage to colonize a new planet. You wake up from deep sleep inside a stasis pod. You expected on the planet, but intead you're assualted by alarms, screams, and explosions are going on all around you. A little girl begs for your help reaching an escape pod before the ship blows up.&#x000A;&#x000A;You can see a body (empty) and a little girl here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-12"/>
+    </children>
+  </item>
+  <item nodeId="node-12">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Heavily Damaged Corridor&#x000A;The corridor is heavily damaged, with flickering lights and debris scattered everywhere. Frantic passengers are fighting each other, trying to get to the escape pods. At the end of the corridor are the lauch bays for the escape pods.&#x000A;&#x000A;You can see a little girl and a Hostile Passenger here.&#x000A;&#x000A;They attack you, dealing 3 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-13"/>
+    </children>
+  </item>
+  <item nodeId="node-13">
+    <command xml:space="preserve">look hostile passenger</command>
+    <result xml:space="preserve">There's blood all over her face and clothes. She's lost it.&#x000A;&#x000A;They attack you, dealing 1 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-14"/>
+    </children>
+  </item>
+  <item nodeId="node-14">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger but miss.&#x000A;&#x000A;They attack you, dealing 3 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-15"/>
+    </children>
+  </item>
+  <item nodeId="node-15">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 3 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-16"/>
+    </children>
+  </item>
+  <item nodeId="node-16">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 6 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-17"/>
+    </children>
+  </item>
+  <item nodeId="node-17">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 10 damage!&#x000A;The Hostile Passenger is dead.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-18"/>
+    </children>
+  </item>
+  <item nodeId="node-18">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Heavily Damaged Corridor&#x000A;The corridor is heavily damaged, with flickering lights and debris scattered everywhere. Frantic passengers are fighting each other, trying to get to the escape pods. At the end of the corridor are the lauch bays for the escape pods.&#x000A;&#x000A;You can see a little girl here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-19"/>
+    </children>
+  </item>
+  <item nodeId="node-19">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Pod Bay 21&#x000A;This escape pod room is chaotic. There's an intense fire fight between passengers here. A vending machine has been tipped over to create a makeshift cover. A passenger pops up and provides covering fire while their friend is attempting to repair the door to the escape pod. Other passengers with pistols fire exhanging here. &#x000A;&#x000A;It isn't worth the trouble to fight over broken escape pod. Your time is better spent looking for another one.&#x000A;&#x000A;You can see a little girl here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-20"/>
+    </children>
+  </item>
+  <item nodeId="node-20">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Heavily Damaged Corridor&#x000A;The corridor is heavily damaged, with flickering lights and debris scattered everywhere. Frantic passengers are fighting each other, trying to get to the escape pods. At the end of the corridor are the lauch bays for the escape pods.&#x000A;&#x000A;You can see a little girl here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-21"/>
+    </children>
+  </item>
+  <item nodeId="node-21">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Pod Bay 22&#x000A;In this escape pod room, the atmosphere is tense. Everyone is desperate to escape. You can see there's still an open escape pod. Enter the Escape pod while you still have a chance.&#x000A;&#x000A;You can see a little girl, an escape pod door, a protective man and a wounded woman here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-22"/>
+    </children>
+  </item>
+  <item nodeId="node-22">
+    <command xml:space="preserve">look man</command>
+    <result xml:space="preserve">He looks desperate to get out with his wife and is ready to fight you to keep this pod&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-23"/>
+    </children>
+  </item>
+  <item nodeId="node-23">
+    <command xml:space="preserve">look woman</command>
+    <result xml:space="preserve">The wounded woman has a big bloody gash on her shoulder. Likely stab wound. She look terrified as she makes her way into the pod. She just wants to leave as soon as possible&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-24"/>
+    </children>
+  </item>
+  <item nodeId="node-24">
+    <command xml:space="preserve">talk man</command>
+    <result xml:space="preserve">The points a pistol at you. "We found this pod first. I'll kill you to save my wife if I have to."&#x000A;&#x000A;You mention that you have a little girl you're trying to save.&#x000A;&#x000A;"Little girl? Are you blind that's a droid! Unless she's an albino, humans don't have red eyes."&#x000A;&#x000A;It's been dark this whole time, but now that you look at the girl in a more lit room, you see that she has red eyes.&#x000A;&#x000A;"I'm a librarian droid. I contain all of humanity's literature. I can't leave without a human escort. It's why I chose you. My mission to preserve knowledge is too important. Please, I can't just all these books die with me!&#x000A;&#x000A;"Like hell I'll give up this escape pod to a damn bot!"&#x000A;&#x000A;He raises his gun and shoots at you.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-25"/>
+    </children>
+  </item>
+  <item nodeId="node-25">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 9 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-26"/>
+    </children>
+  </item>
+  <item nodeId="node-26">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man but miss.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-27"/>
+    </children>
+  </item>
+  <item nodeId="node-27">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 9 damage!&#x000A;The protective man is dead.&#x000A;the woman screams. "NOOOOOOOO!"&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-28"/>
+    </children>
+  </item>
+  <item nodeId="node-28">
+    <command xml:space="preserve">enter pod</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Escape Pod&#x000A;The Escape Pod itself is a 2 seater.  It's calm here as if the chaos outside of it doesn't exist.&#x000A;&#x000A;You can see a little girl, an escape pod door and a lever here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-29"/>
+    </children>
+  </item>
+  <item nodeId="node-29">
+    <command xml:space="preserve">close door</command>
+    <result xml:space="preserve">You close the escape pod door.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-30"/>
+    </children>
+  </item>
+  <item nodeId="node-30">
+    <command xml:space="preserve">lock door</command>
+    <result xml:space="preserve">You lock the escape pod door securely.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-31"/>
+    </children>
+  </item>
+  <item nodeId="node-31">
+    <command xml:space="preserve">pull lever</command>
+    <result xml:space="preserve">You pull the lever and feel the pod shake as it prepares to launch. Some people pound at the glass as the pod blasts off. The little girl watches simply watches in horror. Their faces of desperation etched into both you and the girl's mind. You bury it away as your pod gets more distance. Eventually the Colony ship explodes. You look through the window. Other pods have managed to survive the disaster.&#x000A;&#x000A;&#x000A;&#x000A;    *** You feel your pod shudder again. You look out the window as best you can and see a planet down below. As the pod makes its descent, you close your eyes, hoping you this was all a nightmare and that you'll wake up in your stasis pod. You were all suppose to be the best hope of humanity. With all the carnage that happen, can you even call yourself that? What about the other survivors? Were those who made it really worth saving?&#x000A;&#x000A; You hear a quiet whisper from the girl. "....thank you." ***&#x000A;&#x000A;&#x000A;&#x000A;&#x000A;Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-32">
+    <command xml:space="preserve">wear spacesuit.</command>
+    <result xml:space="preserve">(first taking the spacesuit)&#x000A;You put on the spacesuit.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-89">
+    <command xml:space="preserve">look girl</command>
+    <result xml:space="preserve">She looks scared and lost, desperately needing your help.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-90"/>
+    </children>
+  </item>
+  <item nodeId="node-90">
+    <command xml:space="preserve">talk girl</command>
+    <result xml:space="preserve">"The ship's been hit by a metoerite and everyone is getting evacuated, but the escape pod I'm assigned to got destroyed. Half the escape pods are gone and all the adults are going crazy fighting for the remaining pods! Please help me reach an escape pod!" the little girl begs."&#x000A;&#x000A;If you want to help her, take her hand.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-91"/>
+    </children>
+  </item>
+  <item nodeId="node-91">
+    <command xml:space="preserve">take hand</command>
+    <result xml:space="preserve">You take the little girl's hand, and she looks at you with a mixture of fear and hope.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-92"/>
+    </children>
+  </item>
+  <item nodeId="node-92">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Heavily Damaged Corridor&#x000A;The corridor is heavily damaged, with flickering lights and debris scattered everywhere. Frantic passengers are fighting each other, trying to get to the escape pods. At the end of the corridor are the lauch bays for the escape pods.&#x000A;&#x000A;You can see a little girl and a Hostile Passenger here.&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-93"/>
+    </children>
+  </item>
+  <item nodeId="node-93">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 5 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-94"/>
+    </children>
+  </item>
+  <item nodeId="node-94">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 1 damage!&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-95"/>
+    </children>
+  </item>
+  <item nodeId="node-95">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger but miss.&#x000A;&#x000A;The hostile passenger tries to attack you but misses.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-96"/>
+    </children>
+  </item>
+  <item nodeId="node-96">
+    <command xml:space="preserve">shoot hostile passenger</command>
+    <result xml:space="preserve">You attack the Hostile Passenger, dealing 9 damage!&#x000A;The Hostile Passenger is dead.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-97"/>
+    </children>
+  </item>
+  <item nodeId="node-97">
+    <command xml:space="preserve">e</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Pod Bay 22&#x000A;Here you can see there's still an open escape pod. Enter the Escape pod while you still have a chance.&#x000A;&#x000A;You can see a little girl, an escape pod door, a protective man and a wounded woman here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-98"/>
+    </children>
+  </item>
+  <item nodeId="node-98">
+    <command xml:space="preserve">look man</command>
+    <result xml:space="preserve">He looks desperate to get out with his wife and is ready to fight you to keep this pod&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-99"/>
+    </children>
+  </item>
+  <item nodeId="node-99">
+    <command xml:space="preserve">look woman</command>
+    <result xml:space="preserve">The wounded woman has a big bloody cut on her shoulder. She look terrified as she makes her way into the pod. She just wants to leave as soon as possible&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-100"/>
+    </children>
+  </item>
+  <item nodeId="node-100">
+    <command xml:space="preserve">talk man</command>
+    <result xml:space="preserve">The man points a pistol at you. "We found this pod first. I'll kill you to save my wife if I have to."&#x000A;&#x000A;You mention that you have a little girl you're trying to save.&#x000A;&#x000A;"Little girl? Are you blind that's a droid! Humans don't have red eyes."&#x000A;&#x000A;It's been dark this whole time, but now that you look at the girl in a better lit room, you see that she has red eyes.&#x000A;&#x000A;"I'm a librarian droid. I contain all of humanity's literature and I can't leave without a human escort. It's why I chose you. Please, I can't just let all these books die with me!&#x000A;&#x000A;"Like hell I'll give up this escape pod to a damn bot!"&#x000A;&#x000A;He raises his gun and shoots at you.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-101"/>
+    </children>
+  </item>
+  <item nodeId="node-101">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man but miss.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-102"/>
+    </children>
+  </item>
+  <item nodeId="node-102">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 6 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-103"/>
+    </children>
+  </item>
+  <item nodeId="node-103">
+    <command xml:space="preserve"></command>
+    <result xml:space="preserve">I beg your pardon?&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-104"/>
+    </children>
+  </item>
+  <item nodeId="node-104">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man but miss.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-105"/>
+    </children>
+  </item>
+  <item nodeId="node-105">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 0 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-106"/>
+    </children>
+  </item>
+  <item nodeId="node-106">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 2 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-107"/>
+    </children>
+  </item>
+  <item nodeId="node-107">
+    <command xml:space="preserve">shoot man</command>
+    <result xml:space="preserve">You attack the protective man, dealing 5 damage!&#x000A;The protective man is dead.&#x000A;the woman screams. "NOOOOOOOO!"&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-108"/>
+    </children>
+  </item>
+  <item nodeId="node-108">
+    <command xml:space="preserve">shoot woman</command>
+    <result xml:space="preserve">You attack the wounded woman, dealing 9 damage!&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-109"/>
+    </children>
+  </item>
+  <item nodeId="node-109">
+    <command xml:space="preserve">shoot woman</command>
+    <result xml:space="preserve">You attack the wounded woman, dealing 1 damage!&#x000A;The wounded woman is dead.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-110"/>
+    </children>
+  </item>
+  <item nodeId="node-110">
+    <command xml:space="preserve">enter door</command>
+    <result xml:space="preserve">The little girl follows you closely, holding your hand tightly.&#x000A;&#x000A;Escape Pod&#x000A;The Escape Pod itself is a 2 seater.  It's calm here.&#x000A;&#x000A;You can see a little girl, an escape pod door and a lever here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-111"/>
+    </children>
+  </item>
+  <item nodeId="node-111">
+    <command xml:space="preserve">close door</command>
+    <result xml:space="preserve">You close the escape pod door.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-112"/>
+    </children>
+  </item>
+  <item nodeId="node-112">
+    <command xml:space="preserve">lock door</command>
+    <result xml:space="preserve">You lock the escape pod door securely.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-113"/>
+    </children>
+  </item>
+  <item nodeId="node-113">
+    <command xml:space="preserve">pull lever</command>
+    <result xml:space="preserve">You pull the lever and feel the pod shake as it prepares to launch. The little girl watches in horror as people pound at the window. The pod blasts off.&#x000A;&#x000A;The faces of desperation will forever be etched into your memories. Eventually the Colony ship explodes. Through the window you see other pods that managed to survive the disaster.&#x000A;&#x000A;&#x000A;&#x000A;    *** You feel your pod shudder again. It's your pod drifting to the planet down below. As the pod makes its descent, you close your eyes. Maybe this was all a nightmare and that you'll wake up in your stasis pod again. You were all suppose to be the best of humanity. With all the carnage that happened, can you really say that? What kind of civilization can be made with survivors like these? Were those who made it really worth saving?&#x000A;&#x000A; You hear a quiet whisper from the girl. "....thank you." ***&#x000A;&#x000A;&#x000A;&#x000A;&#x000A;Would you like to RESTART, RESTORE a saved game, QUIT or UNDO the last command?&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+</Skein>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>Graphics</key>
+        <dict>
+            <key>3</key>
+            <string>Figures\magicstudio-art (8).jpg</string>
+            <key>4</key>
+            <string>Figures\magicstudio-art (9).jpg</string>
+            <key>5</key>
+            <string>Figures\magicstudio-art (10).jpg</string>
+            <key>6</key>
+            <string>Figures\magicstudio-art 18.jpg</string>
+            <key>7</key>
+            <string>Figures\starryai_esby4.png</string>
+            <key>8</key>
+            <string>Figures\starryai_t0fp4.png</string>
+            <key>20</key>
+            <string>Figures\magicstudio-art (12).jpg</string>
+        </dict>
+        <key>Sounds</key>
+        <dict>
+            <key>9</key>
+            <string>Sounds\Inescapable - Ugonna Onyekwe.ogg</string>
+            <key>10</key>
+            <string>Sounds\Savior - Telecasted.ogg</string>
+            <key>11</key>
+            <string>Sounds\The Awakening - Patrick Patrikios.ogg</string>
+            <key>12</key>
+            <string>Sounds\Driven to Madness - Ethan Meixsell.ogg</string>
+            <key>13</key>
+            <string>Sounds\ambiant explo.ogg</string>
+            <key>14</key>
+            <string>Sounds\Gun2_3.ogg</string>
+            <key>15</key>
+            <string>Sounds\sword-slash-4.ogg</string>
+            <key>16</key>
+            <string>Sounds\voice_01.ogg</string>
+            <key>17</key>
+            <string>Sounds\voice_02ogg</string>
+            <key>18</key>
+            <string>Sounds\voice_03.ogg</string>
+            <key>19</key>
+            <string>Sounds\voice_04.ogg</string>
+        </dict>
+    </dict>
+</plist>

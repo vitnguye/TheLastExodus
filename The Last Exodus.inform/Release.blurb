@@ -1,0 +1,56 @@
+! Blurb file created by Inform Inform 10.1.2 (build )
+
+status "C:\Program Files\Inform\Internal\HTML\CblorbModel.html" "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.inform\Build\StatusCblorb.html"
+
+
+! Identification
+
+project folder "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.inform"
+release to "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Release"
+
+! Blorb instructions
+
+storyfile leafname "The Last Exodus.gblorb"
+storyfile "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.inform\Build\output.ulx" include
+ifiction "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.inform\Metadata.iFiction" include
+cover "C:\Program Files\Inform\Internal\Miscellany\DefaultCover.jpg"
+picture 1 "C:\Program Files\Inform\Internal\Miscellany\DefaultCover.jpg"
+picture 3 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Figures\magicstudio-art (8).jpg"
+picture 4 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Figures\magicstudio-art (9).jpg"
+picture 5 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Figures\magicstudio-art (10).jpg"
+picture 6 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Figures\magicstudio-art 18.jpg"
+picture 7 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Figures\starryai_esby4.png"
+picture 8 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Figures\starryai_t0fp4.png"
+picture 20 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Figures\magicstudio-art (12).jpg"
+sound 9 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\Inescapable - Ugonna Onyekwe.ogg"
+sound 10 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\Savior - Telecasted.ogg"
+sound 11 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\The Awakening - Patrick Patrikios.ogg"
+sound 12 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\Driven to Madness - Ethan Meixsell.ogg"
+sound 13 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\ambiant explo.ogg"
+sound 14 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\Gun2_3.ogg"
+sound 15 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\sword-slash-4.ogg"
+sound 16 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\voice_01.ogg"
+sound 17 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\voice_02ogg"
+sound 18 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\voice_03.ogg"
+sound 19 "C:\Users\gaven\Desktop\Games\Game Projects\The Last Exodus\The Last Exodus.materials\Sounds\voice_04.ogg"
+
+! Placeholder variables
+
+placeholder [IFID] = "2A55BBCE-2C00-415A-852B-EB8007555377"
+placeholder [RELEASE] = "1"
+placeholder [YEAR] = "2024"
+placeholder [TITLE] = "The Last Exodus"
+placeholder [AUTHOR] = "Victor Nguyen"
+placeholder [BLURB] = "A work of interactive fiction."
+
+! Other material to release
+
+status alternative ||Using 'Release along with cover art', to provide something more distinctive than the default artwork above&nbsp;<a href=inform:/doc401.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with a website'&nbsp;<a href=inform:/doc403.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with an interpreter', for in-browser play on your website&nbsp;<a href=inform:/doc404.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with a file of "Such-and-Such" called "whatever.pdf"', perhaps to add a manual, or a welcoming note&nbsp;<a href=inform:/doc399.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with the source text'&nbsp;<a href=inform:/doc410.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with a solution'&nbsp;<a href=inform:/doc409.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with the library card'&nbsp;<a href=inform:/doc410.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with the introductory booklet'&nbsp;<a href=inform:/doc402.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with the introductory postcard'&nbsp;<a href=inform:/doc402.html><img border=0 src=inform:/doc_images/help.png></a>||
